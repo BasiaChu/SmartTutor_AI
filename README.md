@@ -1,13 +1,14 @@
-# SmartTutor
-Narzędzie wspierające nauczycieli angielskiego za pomocą AI. Asystent analizuje zdjęcia prac, koryguje i ocenia błędy według poziomu zaawansowania ucznia. System przechowuje wyniki i generuje spersonalizowane ćwiczenia na podstawie dawnych pomyłek.
 
 # AI English Tutor Assistant
 
-Projekt akademicki wspierający pracę korepetytorów języka angielskiego za pomocą sztucznej inteligencji. Aplikacja automatyzuje proces sprawdzania zadań, dostosowując ocenę do poziomu ucznia, oraz pomaga w utrwalaniu wiedzy poprzez generowanie spersonalizowanych ćwiczeń.
+> **Note:** This is an academic project designed to streamline the workflow of English language tutors using Artificial Intelligence.
 
-## Główne funkcjonalności
+This application acts as a smart teaching assistant. It automates the process of checking assignments, scales grading criteria to match the student's proficiency level, and reinforces learning by generating personalized exercises based on historical data.
 
-* **Analiza obrazu (AI):** Rozpoznawanie i analiza tekstu bezpośrednio ze zdjęć prac nadesłanych przez uczniów.
-* **Inteligentna korekta i ocena:** Wykrywanie błędów z uwzględnieniem odpowiednich kryteriów dla różnych poziomów zaawansowania językowego.
-* **Baza danych i śledzenie postępów:** Przechowywanie historii prac i wyników poszczególnych użytkowników.
-* **Generowanie zadań:** Automatyczne tworzenie nowych, dedykowanych ćwiczeń na podstawie najczęściej popełnianych przez ucznia błędów.
+## Key Features
+
+* **AI Image Analysis:** Extracts and analyzes handwritten or printed text directly from photos of student assignments.
+* **Smart Correction & Grading:** Detects errors and evaluates work using specific criteria tailored to different language proficiency levels (e.g., A2, B2, C1).
+* **Database & Progress Tracking:** Securely stores assignment history and individual student performance metrics.
+* **Dynamic Task Generation:** Automatically creates new, customized exercises targeting the exact mistakes previously made by the student.
+
